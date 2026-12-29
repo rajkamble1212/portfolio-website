@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Portfolio.</h2>
+            <button id="themeBtn" type="button">
+    Change Theme
+</button>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Hello, I'm a Student Of Diploma In INFORMATION TECHNOLOGY in Third Year</h1>
+            <p>Welcome to my personal portfolio website.</p>
+            <a href="#contact">Contact Me</a>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello My Name is Rajvardhan Yuvraj Kamble. I am a Student of IT. Now I am in third year of Diploma , in Government Polytechnic Kolhapur
+         </p>
+
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <p>1.HTML
+
+               2.css
+
+               3.js
+
+               4.SQL
+
+               5.c programming
+
+               6.c++
+
+            (basic of all languages)
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <p>User Login And Authentication,Simple Calculator, Quiz Website Website</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+           <form id="contactForm">
+
+    <label for="name">Your Name</label>
+    <input type="text" id="name"
+        required minlength="3"
+        placeholder="Enter your name">
+
+    <label for="email">Your Email</label>
+    <input type="email" id="email"
+        required placeholder="Enter your email">
+
+    <label for="message">Your Message</label>
+    <textarea id="message"
+        required minlength="10"
+        placeholder="Write your message"></textarea>
+
+    <button type="submit">Submit</button>
+
+    <p id="formStatus" aria-live="polite"></p>
+
+</form>
+
+  
+        </section>
+    </main>
+
+    <footer>
+        <p>My Developer Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
